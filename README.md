@@ -9,11 +9,11 @@ To write a program to implement the Decision Tree Regressor Model for Predicting
 
 ## Algorithm
 
-1.Import the required libraries such as Pandas and RandomForestClassifier.
-2.Create a dataset containing temperature, humidity and weather conditions.
-3.Separate the input features and target variable.
-4.Train the Random Forest Classifier using the dataset.
-5.Predict the weather condition and display the output. 
+1. Import the required libraries such as Pandas and RandomForestClassifier.
+2. Create a dataset containing temperature, humidity and weather conditions.
+3. Separate the input features and target variable.
+4. Train the Random Forest Classifier using the dataset.
+5. Predict the weather condition and display the output. 
 
 ## Program:
 ```
